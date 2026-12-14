@@ -35,23 +35,23 @@ So yeah, the bigger picture is:
 ### [HomeLog by Urban Company](https://github.com/Eternal9294f/Homelog-by-UrbanCompany)
 `Retention` `Guardrails` `AI Discovery & Eval` `MVP`
 
-**What it is:** A post service home upkeep diary and recall ledger made to help lift 90 day repeat bookings for Urban Company without coupons, spam, or auto booking.
+**What it is:** A post-service home-upkeep diary and recall ledger designed to lift 90-day repeat bookings for Urban Company without coupons, spam, or auto-booking.
 
-**Concepts used:** Post service memory and warranty tracking, anti nudge guardrails that pause prompts while an item is healthy, opt in reminders with calendar export, and a review discovery pipeline tested against a hand labeled Golden Set.
+**Concepts used:** Post-service memory and warranty tracking, anti-nudge guardrails that pause prompts. At the same time, an item is healthy, opt-in reminders with calendar export, and a review discovery pipeline tested against a hand-labeled Golden Set.
 
-### [WeatherMood](#)
+### [WeatherMood](https://github.com/Eternal9294f/WeatherMood)
 `Mood & Context` `Interactive UI` `Product Concept`
 
 **What it is:** A project exploring how weather and mood shape everyday context and screen feel, pairing clean visual states with lightweight interaction.
 
-**Concepts used:** Context aware UI, mood states, calm visual hierarchy, and interactive atmosphere toggles like light and dark modes plus seasonal snow cues.
+**Concepts used:** Context-aware UI, mood states, calm visual hierarchy, and interactive atmosphere toggles like light and dark modes plus seasonal snow cues.
 
-### [Outpost](#)
+### [Outpost](https://github.com/Eternal9294f/TheOutpost)
 `Workflows` `Exploration` `Systems Design`
 
 **What it is:** A working concept around structured exploration, planning, and turning rough ideas into practical tools.
 
-**Concepts used:** Modular workflows, step by step state tracking, and turning messy early notes into clear, usable flows.
+**Concepts used:** Modular workflows, step-by-step state tracking, and turning messy early notes into clear, usable flows.
 
 # The kind of builder I want to become
 
