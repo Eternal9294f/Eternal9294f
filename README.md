@@ -16,7 +16,7 @@ Currently learning and practicing:
 `Product Thinking` · `Social & Growth Systems` · `AI Workflows` · `Analytics & SQL` · `APIs` · `Prototyping`
 
 ## 🌍 A Little About Me
--
+
 Outside of tech, I'm obsessed with travel.
 
 I can spend way too much time watching travel vlogs, discovering places I've never been, and planning imaginary trips.
@@ -28,7 +28,7 @@ So yeah, the bigger picture is:
 **Build cool things → work from anywhere → see the world.**
 
 *Nae: Everything around us is a product.*
--
+
 
 ## 🛠️ Projects
 
