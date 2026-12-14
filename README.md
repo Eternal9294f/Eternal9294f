@@ -68,51 +68,7 @@ Write me something cool: aditya.naagar.contact@gmail.com
 **Portfolio:** [Coming soon]
 
 
-----
 
-# Hi, I'm Aditya
-
-<div align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&pause=1000&color=6D4AFF&center=true&vCenter=true&width=640&lines=Product+%26+Growth+Builder;Turning+user+signals+into+high+trust+products;Analytics%2C+AI+workflows+%26+0-to-1+execution"
-    alt="Animated introduction: Product and Growth Builder"
-  />
-</div>
-
-Building data-informed, user-first product and growth solutions across consumer retention, analytics, and AI-assisted discovery workflows.
-
-## Core Focus & Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Product_Strategy-0F0F0F?style=flat-square&logoColor=white" alt="Product Strategy" />
-  <img src="https://img.shields.io/badge/Growth_%26_Retention-6D4AFF?style=flat-square&logoColor=white" alt="Growth and Retention" />
-  <img src="https://img.shields.io/badge/Product_Analytics-3178C6?style=flat-square&logoColor=white" alt="Product Analytics" />
-  <img src="https://img.shields.io/badge/SQL_%26_Spreadsheets-339933?style=flat-square&logoColor=white" alt="SQL and Spreadsheets" />
-  <img src="https://img.shields.io/badge/React_%26_TypeScript-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React and TypeScript" />
-  <img src="https://img.shields.io/badge/AI_%26_Workflow_Eval-3776AB?style=flat-square&logoColor=white" alt="AI and Workflow Eval" />
-</p>
-
-I frame product problems around real user behavior and business metrics, validate hypotheses with quantitative and qualitative research, ship working prototypes, and evaluate AI outputs against human-labeled benchmarks.
-
-**Also working with:** Funnel & cohort metrics, A/B & guardrail design, user interviews, PRDs & pitch decks, Git/GitHub, and automated workflows.
-
-## Featured Works
-
-### [HomeLog by Urban Company](https://github.com/Eternal9294f/Homelog-by-UrbanCompany)
-
-`Product Strategy` `Retention & Guardrails` `React` `UX Prototype`
-
-Post-service home upkeep diary and recall ledger designed to lift 90-day repeat bookings without discounts, spam, or auto-booking. Features a 10-category service logger, care-window health states, opt-in reminders, and `.ics` calendar exports.
-
-### [AI Discovery Engine & Golden Set Audit](https://github.com/Eternal9294f/Homelog-by-UrbanCompany)
-
-`AI Evaluation` `Data Filtering` `Insight Synthesis` `Research`
-
-Research pipeline that ingests large public review datasets, filters out negativity bias to surface customer-controllable repeat barriers, and audits model accuracy against a hand-labeled Golden Set.
-
-> The pinned repositories below contain additional product, analytics, and prototype projects.
-
-## Connect
 
 <p align="center">
   <a href="https://github.com/Eternal9294f"><img src="https://img.shields.io/badge/GitHub-0F0F0F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
