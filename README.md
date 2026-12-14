@@ -15,13 +15,20 @@ Currently learning and practicing:
 
 `Product Thinking` · `Social & Growth Systems` · `AI Workflows` · `Analytics & SQL` · `APIs` · `Prototyping`
 
-## 🌍 Where This Is Going
+## 🌍 A Little About Me
+-
+Outside of tech, I'm obsessed with travel.
 
-Outside of tech, I spend too much time watching travel vlogs, spotting places I want to visit, and mapping out trips. Part of what I am building toward is working remotely and seeing the world along the way.
+I can spend way too much time watching travel vlogs, discovering places I've never been, and planning imaginary trips.
+
+One of my long-term goals is to build a career that lets me **work from anywhere and eventually travel the world**.
+
+So yeah, the bigger picture is:
 
 **Build cool things → work from anywhere → see the world.**
 
-*Note: Everything around us is a product.*
+*Nae: Everything around us is a product.*
+-
 
 ## 🛠️ Projects
 
@@ -46,14 +53,20 @@ Outside of tech, I spend too much time watching travel vlogs, spotting places I 
 
 **Concepts used:** Modular workflows, step by step state tracking, and turning messy early notes into clear, usable flows.
 
-## 🧠 How I Like to Build
+# The kind of builder I want to become
 
-I do not want to just stack tools. I want to know why a product should exist first, then connect user behavior, data, and execution.
+I don't want to just learn tools.
 
-* **Think like a PM:** Start with real user friction, clear problem framing, and honest trade offs.
-* **Measure like an analyst:** Watch funnels, retention signals, and real behavior instead of guessing.
-* **Build like a maker:** Test ideas with prototypes and AI workflows, then refine them.
-* **Stay curious like a beginner:** Keep asking how products, media, and systems actually work.
+I want to understand why a product should exist before figuring out how to build it.
+
+I want to be able to move between the user, the product, the data, and the technology without treating any of them as someone else's problem.
+
+Basically:
+
+Think like a PM.
+Measure like an analyst.
+Build like a maker.
+Stay curious like a beginner.
 
 ## 📫 Find Me
 
